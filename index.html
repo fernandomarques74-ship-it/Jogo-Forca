@@ -1,0 +1,76 @@
+<html lang="pt-BR">
+     <head>
+          <meta charset="UTF-8">
+          <meta name="viewport" content="width=device-width, initial-scale=1.0">
+          <title>Jogo da Forca - Adivinhe a Palavra Secreta</title>
+          <meta name="description" content="Jogue o clássico Jogo da Forca em português. Adivinhe a palavra secreta escolhendo letras. Diversos temas disponíveis.">
+          <meta name="author" content="Fernando Marques">
+          <meta name="keywords" content="jogo da forca, hangman, jogo, adivinhar palavra, português, diversão">
+          <meta property="og:title" content="Jogo da Forca - Adivinhe a Palavra Secreta">
+          <meta property="og:descricoloqueption" content="Jogue o clássico Jogo da Forca em português. Adivinhe a palavra secreta escolhendo letras.">
+          <meta property="og:type" content="website">
+          <link rel="stylesheet" href="style.css">
+     </head>
+     <body>
+        <main>
+        <div class="box-container">
+             <div id="box-secreta">
+             <h1>DESCUBRA A PALAVRA SECRETA</h1>
+                  <div id="palavra-secreta">xx</div>
+             </div>
+        </div>
+        <div class="box-container">
+             <div id="box-tentativas">
+             TENTATIVAS : 6
+             </div>
+        </div>
+           <div class="box-container">
+             <div id="box-resposta"></div>
+        </div>
+        <div class="box-container">
+             <label for="tema-select">Escolha um Tema:</label>
+             <select id="tema-select" onchange="setTema(this.value)">
+                 <option value="Animais Terrestres">Animais Terrestres</option>
+                 <option value="Animais Marinhos">Animais Marinhos</option>
+                 <option value="Planetas">Planetas</option>
+                 <option value="Frutas">Frutas</option>
+                 <option value="Esportes">Esportes</option>
+                 <option value="Paises">Países</option>
+             </select>
+        </div>
+        <div class="box-container">
+             <div class="box-letra" id="tecla-A" onclick="verificaLetraEscolhida('A')">A</div>
+             <div class="box-letra" id="tecla-B" onclick="verificaLetraEscolhida('B')">B</div>
+             <div class="box-letra" id="tecla-C" onclick="verificaLetraEscolhida('C')">C</div>
+             <div class="box-letra" id="tecla-D" onclick="verificaLetraEscolhida('D')">D</div>
+             <div class="box-letra" id="tecla-E" onclick="verificaLetraEscolhida('E')">E</div>
+             <div class="box-letra" id="tecla-F" onclick="verificaLetraEscolhida('F')">F</div>
+             <div class="box-letra" id="tecla-G" onclick="verificaLetraEscolhida('G')">G</div>
+             <div class="box-letra" id="tecla-H" onclick="verificaLetraEscolhida('H')">H</div>
+             <div class="box-letra" id="tecla-I" onclick="verificaLetraEscolhida('I')">I</div>
+        </div>
+        <div class="box-container">
+             <div class="box-letra" id="tecla-J" onclick="verificaLetraEscolhida('J')">J</div>
+             <div class="box-letra" id="tecla-K" onclick="verificaLetraEscolhida('K')">K</div>
+             <div class="box-letra" id="tecla-L" onclick="verificaLetraEscolhida('L')">L</div>
+             <div class="box-letra" id="tecla-M" onclick="verificaLetraEscolhida('M')">M</div>
+             <div class="box-letra" id="tecla-N" onclick="verificaLetraEscolhida('N')">N</div>
+             <div class="box-letra" id="tecla-O" onclick="verificaLetraEscolhida('O')">O</div>
+             <div class="box-letra" id="tecla-P" onclick="verificaLetraEscolhida('P')">P</div>
+             <div class="box-letra" id="tecla-Q" onclick="verificaLetraEscolhida('Q')">Q</div>
+             <div class="box-letra" id="tecla-R" onclick="verificaLetraEscolhida('R')">R</div>
+        </div>
+        <div class="box-container">
+             <div class="box-letra" id="tecla-S" onclick="verificaLetraEscolhida('S')">S</div>
+             <div class="box-letra" id="tecla-T" onclick="verificaLetraEscolhida('T')">T</div>
+             <div class="box-letra" id="tecla-U" onclick="verificaLetraEscolhida('U')">U</div>
+             <div class="box-letra" id="tecla-V" onclick="verificaLetraEscolhida('V')">V</div>
+             <div class="box-letra" id="tecla-W" onclick="verificaLetraEscolhida('W')">W</div>
+             <div class="box-letra" id="tecla-X" onclick="verificaLetraEscolhida('X')">X</div>
+             <div class="box-letra" id="tecla-Y" onclick="verificaLetraEscolhida('Y')">Y</div>
+             <div class="box-letra" id="tecla-Z" onclick="verificaLetraEscolhida('Z')">Z</div>
+             <div class="box-letra" onclick="reiniciarJogo()"><img src="atualizar.png" alt="Reiniciar Jogo"></div>
+        </div>
+        <script src="script.js"></script>
+     </body>
+</html>
