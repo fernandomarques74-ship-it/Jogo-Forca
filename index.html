@@ -7,21 +7,24 @@
           <meta name="author" content="Fernando Marques">
           <meta name="keywords" content="jogo da forca, hangman, jogo, adivinhar palavra, português, diversão">
           <meta property="og:title" content="Jogo da Forca - Adivinhe a Palavra Secreta">
-          <meta property="og:descricoloqueption" content="Jogue o clássico Jogo da Forca em português. Adivinhe a palavra secreta escolhendo letras.">
+          <meta property="og:description" content="Jogue o clássico Jogo da Forca em português. Adivinhe a palavra secreta escolhendo letras.">
           <meta property="og:type" content="website">
           <link rel="stylesheet" href="style.css">
+          <link rel="preconnect" href="https://fonts.googleapis.com">
+          <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+          <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
      </head>
      <body>
         <main>
         <div class="box-container">
              <div id="box-secreta">
-             <h1>DESCUBRA A PALAVRA SECRETA</h1>
+             <h1>🕵️ DESCUBRA A PALAVRA SECRETA</h1>
                   <div id="palavra-secreta">xx</div>
              </div>
         </div>
         <div class="box-container">
              <div id="box-tentativas">
-             TENTATIVAS : 6
+             💖 TENTATIVAS: 6
              </div>
         </div>
            <div class="box-container">
@@ -69,7 +72,7 @@
              <div class="box-letra" id="tecla-X" onclick="verificaLetraEscolhida('X')">X</div>
              <div class="box-letra" id="tecla-Y" onclick="verificaLetraEscolhida('Y')">Y</div>
              <div class="box-letra" id="tecla-Z" onclick="verificaLetraEscolhida('Z')">Z</div>
-             <div class="box-letra" onclick="reiniciarJogo()"><img src="atualizar.png" alt="Reiniciar Jogo"></div>
+             <div class="box-letra btn-reiniciar" onclick="reiniciarJogo()" title="Reiniciar Jogo">🔄</div>
         </div>
         <script src="script.js"></script>
      </body>
